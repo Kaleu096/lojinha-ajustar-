@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Encontre os melhores carros e motos com o melhor preço do Brasil. Modelos econômicos, confiáveis e transparentes." />
+  <meta name="keywords" content="carros, motos, veículos, vendas, preços baixos, Fiat, Renault, Nissan, Harley, Ducati" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AutoVendas Brasil" />
+  <meta property="og:description" content="Os melhores carros e motos com preços incríveis!" />
+  <meta property="og:url" content="https://seusite.com" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AutoVendas Brasil" />
+  <meta name="twitter:description" content="Veja os carros e motos mais econômicos do Brasil." />
+
+  <title>AutoVendas Brasil</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  
+  <!-- Manifest -->
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <h1 class="logo">Klz AutoVendas Brasil</h1>
+      <nav role="navigation" aria-label="Menu Principal">
+        <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        <ul class="nav-menu">
+          <li><a href="#">Home</a></li>
+          <li><a href="#veiculos">Veículos</a></li>
+          <li><a href="#motos">Motos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <h2>Encontre seu próximo carro ou moto com o melhor preço do Brasil</h2>
+        <p>Modelos econômicos com confiança e transparência nos preços de abril/maio de 2025.</p>
+      </section>
+
+      <!-- Seção de Carros -->
+      <section id="veiculos" class="listagem">
+        <h2>Carros em Destaque</h2>
+        <div class="filters">
+          <input type="text" id="search" placeholder="Buscar modelo de carro..." />
+        </div>
+        <div class="cards" id="car-cards">
+          <div class="card" data-title="Fiat Mobi Like">
+            <div class="content">
+              <h3>Fiat Mobi Like</h3>
+              <p><strong>Preço a partir de:</strong> R$ 76.990</p>
+              <p>Motor 1.0 Firefly Flex, 75 cv, câmbio manual – o modelo mais acessível do Brasil em 2025.</p>
+            </div>
+          </div>
+          <div class="card" data-title="Renault Kwid Zen">
+            <div class="content">
+              <h3>Renault Kwid Zen</h3>
+              <p><strong>Preço a partir de:</strong> R$ 77.240</p>
+              <p>Motor 1.0 SCe 12V, 71 cv, câmbio manual – o segundo mais barato do país.</p>
+            </div>
+          </div>
+          <div class="card" data-title="Citroën C3 Live 1.0">
+            <div class="content">
+              <h3>Citroën C3 Live 1.0</h3>
+              <p><strong>Preço a partir de:</strong> R$ 80.200</p>
+              <p>Motor 1.0 Firefly Flex, 75 cv, câmbio manual – conforto e economia no mesmo modelo.</p>
+            </div>
+          </div>
+          <div class="card" data-title="Fiat Argo 1.0 Flex">
+            <div class="content">
+              <h3>Fiat Argo 1.0 Flex</h3>
+              <p><strong>Preço a partir de:</strong> R$ 89.990</p>
+              <p>Motor 1.0 Firefly Flex, 75 cv, câmbio manual – mais espaço e versatilidade para o dia a dia.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção de Motos -->
+      <section id="motos" class="listagem">
+        <h2>Motos em Destaque</h2>
+        <div class="filters">
+          <input type="text" id="moto-search" placeholder="Buscar modelo de moto..." />
+        </div>
+        <div class="cards moto-cards" id="moto-cards">
+          <div class="card" data-title="Harley-Davidson Iron 883">
+            <div class="content">
+              <h3>Harley-Davidson Iron 883</h3>
+              <p><strong>Preço a partir de:</strong> R$ 39.900</p>
+              <p>Motor V2, 883cc, 53 cv – um clássico das ruas com estilo e potência.</p>
+            </div>
+          </div>
+          <div class="card" data-title="Ducati Monster 1200">
+            <div class="content">
+              <h3>Ducati Monster 1200</h3>
+              <p><strong>Preço a partir de:</strong> R$ 65.000</p>
+              <p>Motor 1198cc, 150 cv – uma das motos mais desejadas para quem busca adrenalina e performance.</p>
+            </div>
+          </div>
+          <div class="card" data-title="Honda CB 500X">
+            <div class="content">
+              <h3>Honda CB 500X</h3>
+              <p><strong>Preço a partir de:</strong> R$ 26.990</p>
+              <p>Motor 471cc, 47 cv – perfeita para aventuras em qualquer terreno.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="contato">
+    <h2>Entre em Contato</h2>
+    <p>Tem alguma dúvida ou quer saber mais? Fale conosco agora mesmo!</p>
+    <div class="contato-buttons">
+      <a href="https://wa.me/5591999999999" target="_blank" class="btn-whatsapp">
+        <i class="fab fa-whatsapp"></i> Enviar mensagem no WhatsApp
+      </a>
+      <a href="mailto:contato@autovendasbrasil.com.br" class="btn-email">
+        <i class="fas fa-envelope"></i> Enviar e-mail
+      </a>
+    </div>
+  </footer>
+
+  <!-- Loader -->
+  <div id="loader" style="display: none;">
+    <div class="spinner"></div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
